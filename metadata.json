@@ -1,0 +1,6 @@
+{
+  "name": "CRAZY YOLO 과수원 드론 통합 콘솔",
+  "description": "CRAZY YOLO 기반 과일 성숙도 분류, ROS2·PX4 자율 드론 스웜 미션 플래닝, Jetson TensorRT 최적화 및 Gazebo SITL 구축을 통합한 Physical AI 엔지니어링 워크벤치입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
